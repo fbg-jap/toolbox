@@ -1,0 +1,7 @@
+export default function Loading() {
+	return (
+		<div className="h-screen flex flex-col items-center justify-center">
+			Loading...
+		</div>
+	);
+}
